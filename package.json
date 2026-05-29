@@ -1,0 +1,42 @@
+{
+  "name": "welcome-to-gauntlet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server/index.js",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "@colyseus/ws-transport": "^0.15.3",
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "@react-three/postprocessing": "^2.19.1",
+    "colyseus": "^0.15.57",
+    "colyseus.js": "^0.15.28",
+    "express": "^4.22.2",
+    "gsap": "^3.15.0",
+    "howler": "^2.2.4",
+    "leva": "^0.9.36",
+    "phaser": "^3.90.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/howler": "^2.2.13",
+    "@types/react": "^18.3.29",
+    "@types/react-dom": "^18.3.7",
+    "@types/three": "^0.169.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "playwright": "^1.60.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.0.0"
+  }
+}

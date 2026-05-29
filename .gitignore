@@ -1,0 +1,17 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env
+.env.*
+.vercel
+.vscode
+
+# redundant sprite archives — the extracted PNGs are what the game uses
+public/assets/sprites/**/*.zip
+
+# local working notes, not part of the project
+HANDOFF.md
+
+# Claude Code local settings
+.claude

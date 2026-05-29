@@ -1,0 +1,15 @@
+{
+  "cell": 384,
+  "footY": 360,
+  "cols": 8,
+  "charW": 114,
+  "charH": 256,
+  "anims": {
+    "victory": {
+      "start": 0,
+      "count": 7,
+      "fps": 10,
+      "loop": false
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "cell": 384,
+  "footY": 360,
+  "cols": 8,
+  "charW": 149,
+  "charH": 256,
+  "anims": {
+    "idle": {
+      "start": 0,
+      "count": 7,
+      "fps": 8,
+      "loop": true
+    },
+    "walk": {
+      "start": 7,
+      "count": 7,
+      "fps": 12,
+      "loop": true
+    },
+    "jab": {
+      "start": 14,
+      "count": 9,
+      "fps": 15,
+      "loop": false
+    },
+    "kick": {
+      "start": 23,
+      "count": 9,
+      "fps": 14,
+      "loop": false
+    },
+    "crouch": {
+      "start": 32,
+      "count": 5,
+      "fps": 10,
+      "loop": false
+    },
+    "jump": {
+      "start": 37,
+      "count": 7,
+      "fps": 12,
+      "loop": false
+    },
+    "hit": {
+      "start": 44,
+      "count": 5,
+      "fps": 16,
+      "loop": false
+    },
+    "ko": {
+      "start": 49,
+      "count": 7,
+      "fps": 11,
+      "loop": false
+    },
+    "block": {
+      "start": 56,
+      "count": 5,
+      "fps": 10,
+      "loop": true
+    },
+    "uppercut": {
+      "start": 61,
+      "count": 7,
+      "fps": 16,
+      "loop": false
+    },
+    "sweep": {
+      "start": 68,
+      "count": 7,
+      "fps": 16,
+      "loop": false
+    }
+  }
+}
