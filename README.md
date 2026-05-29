@@ -4,7 +4,7 @@
 
 ### A browser fighting game with real-time online multiplayer — built in under 24 hours.
 
-[![Play](https://img.shields.io/badge/▶_PLAY_NOW-ff5a1a?style=for-the-badge)](#-play)
+[![Play](https://img.shields.io/badge/▶_PLAY_NOW-ff5a1a?style=for-the-badge)](https://gauntlet-production-0f88.up.railway.app)
 [![Stack](https://img.shields.io/badge/React_+_Phaser_+_Three.js_+_Colyseus-1a1a2e?style=for-the-badge)](#-tech-stack)
 [![Built in](https://img.shields.io/badge/⏱_built_in-%3C24h-ffd24a?style=for-the-badge)](#-the-24-hour-story)
 
@@ -79,7 +79,7 @@ Why this shape? The combat sim is timer/tween-driven and non-deterministic, so t
 
 ## 🚀 Play
 
-> Live URL: _added on first deploy — see Deploy below._
+> **▶ Live: https://gauntlet-production-0f88.up.railway.app**
 
 **Online:** on the character-select screen, click **HOST** to get a code, share it, and have your friend type it into **JOIN**. You drop straight into a synced match.
 **Solo:** **FIGHT THE CPU** (a real footsie/anti-air/combo AI) or **WATCH CPU v CPU**.
